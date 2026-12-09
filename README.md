@@ -1,2 +1,41 @@
 # windows-sysmon-threat-detection-lab
 A hands-on Windows Sysmon lab for monitoring system activities, investigating security events, and detecting suspicious behaviour.
+
+## Exercise: Network Connection Monitoring (Sysmon Event ID 3)
+
+### Objective
+To configure Sysmon to monitor network connections and identify which processes initiate outbound network communication.
+
+### Tools Used
+- Windows Server 2022
+- Sysmon 15.22
+- PowerShell
+- SwiftOnSecurity Sysmon Configuration
+
+### Practical Activity
+1. Applied the SwiftOnSecurity Sysmon configuration.
+2. Opened Microsoft Edge to generate network activity.
+3. Used PowerShell's Test-NetConnection command to test an HTTPS connection to example.com.
+4. Checked the Sysmon Operational log for Event ID 3.
+
+### Command Used
+
+Test-NetConnection example.com -Port 443
+
+### Findings
+Sysmon successfully recorded a network connection initiated by PowerShell.
+
+- Event ID: 3
+- Process: powershell.exe
+- Protocol: TCP
+- Source IP: 10.0.2.15
+- Destination IP: 172.66.147.243
+- Destination Port: 443
+- Connection initiated: True
+- User: Administrator
+
+### Security Observation
+PowerShell can establish legitimate network connections, but attackers may also misuse it for malicious communication. Event ID 3 provides useful evidence for investigating the process responsible for a connection, its destination, and the network port involved.
+
+### Outcome
+Successfully configured Sysmon network connection monitoring and verified that Event ID 3 records outbound network activity.
