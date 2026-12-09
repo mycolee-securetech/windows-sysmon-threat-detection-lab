@@ -53,3 +53,27 @@ Successfully configured Sysmon network connection monitoring and verified that E
 **3. Network Connection – Destination Details**
 
 ![Network Connection Bottom Details](screenshots/sysmon-event-id-3-network-connection-bottom.png)
+
+## Additional Screenshots and Evidence
+
+### 1. Sysmon Installation and Service Verification
+
+![Sysmon Service Running](screenshots/sysmon-service-running.png)
+
+### 2. Event ID 1 – Process Creation
+
+![Sysmon Event ID 1 Event List](screenshots/sysmon-event-id-1-event-list.png)
+
+![Sysmon Event ID 1 General Details](screenshots/sysmon-event-id-1-general-details.png)
+
+### 3. Notepad Process Investigation
+
+![Notepad Process Creation](screenshots/sysmon-notepad-process-creation.png)
+
+![Notepad Parent Process](screenshots/sysmon-notepad-parent-process.png)
+
+### 4. Paint Process Investigation
+
+![Paint Process Creation](screenshots/sysmon-paint-process-creation.png)
+
+![Paint Parent Process](screenshots/sysmon-paint-parent-process.png)
