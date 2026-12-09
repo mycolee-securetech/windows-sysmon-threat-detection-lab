@@ -39,3 +39,17 @@ PowerShell can establish legitimate network connections, but attackers may also 
 
 ### Outcome
 Successfully configured Sysmon network connection monitoring and verified that Event ID 3 records outbound network activity.
+
+### Screenshots – Event ID 3: Network Connection
+
+**1. Event ID 3 Event List**
+
+![Sysmon Event ID 3 Event List](screenshots/sysmon-event-id-3-event-list.png)
+
+**2. Network Connection – Process and Source Details**
+
+![Network Connection Top Details](screenshots/sysmon-event-id-3-network-connection-top.png)
+
+**3. Network Connection – Destination Details**
+
+![Network Connection Bottom Details](screenshots/sysmon-event-id-3-network-connection-bottom.png)
